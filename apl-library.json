@@ -1,20 +1,20 @@
 {
-  "name": "pytest_deadfixtures",
-  "package": "pytest-deadfixtures",
-  "version": "1.0.0",
-  "title": "مكتبة pytest_deadfixtures — مكتبة pytest_deadfixtures للغة APL للغة APL",
-  "description": "مكتبة pytest_deadfixtures للغة APL. كلمات عربية للغة APL تلف حزمة pytest_deadfixtures.",
-  "entry": "pytest_deadfixtures_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pytest-deadfixtures"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pytest_deadfixtures"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pytest_deadfixtures"
+ "name": "pytest_deadfixtures",
+ "package": "pytest-deadfixtures",
+ "version": "1.0.0",
+ "title": "مكتبة pytest_deadfixtures للغة APL",
+ "description": "مكتبة pytest_deadfixtures للغة APL. كلمات عربية للغة APL تلف حزمة pytest_deadfixtures.",
+ "entry": "pytest_deadfixtures_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pytest-deadfixtures"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pytest_deadfixtures"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pytest_deadfixtures"
 }
